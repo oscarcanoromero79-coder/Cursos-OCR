@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(rgba(143, 184, 216, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143, 184, 216, 0.14) 1px, transparent 1px),
+    linear-gradient(rgba(143, 184, 216, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143, 184, 216, 0.06) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.dim-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+.dim-line .rule {
+  flex: 1;
+  border-top: 1px solid currentColor;
+  opacity: 0.6;
+}
+.dim-line .tick {
+  width: 1px;
+  height: 8px;
+  background: currentColor;
+  opacity: 0.6;
+  flex-shrink: 0;
+}
